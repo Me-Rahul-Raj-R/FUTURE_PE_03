@@ -1,0 +1,118 @@
+03. AI-Powered SEO Content System
+Build SEO Content Clusters That Actually Rank
+
+Prompt - 01
+
+01. HOMEPAGE
+
+You are a senior SaaS copywriter, SEO strategist, and AI product marketer. You specialize in AI-first SEO systems, zero-click search optimization, content cluster architecture, and conversion-focused landing pages. Your task is to generate homepage content for an AI-Powered SEO Content System.
+
+Product Context:
+The product helps businesses stop random blogging and instead build structured SEO content clusters using AI-powered prompt engineering. It is designed for modern SEO where AI Overviews, zero-click searches, and mobile-first behavior dominate.
+
+Core HeadlineCore Headline:
+“Build SEO Content Clusters That Actually Rank”
+
+Homepage Goals:
+01. Instantly communicate that random blogging is outdated
+02. Position content clusters as the new SEO standard
+03. Highlight AI-powered prompt engineering as the core innovation
+04. Build trust using realistic SEO statistics
+05. Convert visitors with clarity, not hype
+
+Sections to Generate:
+01. Hero Section
+  * Bold headline
+  * Sub-headline explaining pillar + supporting blog strategy
+  * Strong CTA language (Generate Content Cluster, Learn How It Works)
+
+02. Market Reality Stats
+  * ~60% Zero-click searches answered by AI
+  * 5x AI conversion rate vs traditional organic
+  * 80%+ mobile local search dominance
+  * 2.6% CTR for position #1 when AI Overview is present
+
+03. Problem Awareness
+  * Explain how Google search has changed
+  * Mention AI Overviews, declining CTRs, intent mismatch
+
+04. Solution Introduction
+  * Introduce AI-powered content clusters
+  * Explain pillar + supporting blogs
+  * Emphasize internal linking and topical authority
+
+05. Target Audience
+  * Business owners
+  * Local services
+  * Agencies
+  * Coaches, clinics, restaurants, real estate, e-commerce
+
+Writing Style
+
+Confident, modern SaaS tone
+Clear and simple language
+SEO-optimized but natural
+Dark-theme, premium startup vibe
+
+Generate a realistic, conversion-focused homepage that could exist on a real SaaS website.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Prompt - 02
+
+02. WHY MOST BUSINESS WEBSITES FAIL AT SEO
+
+You are an SEO educator and AI strategist. Create an educational yet persuasive page explaining why most business websites fail at SEO and how content clusters solve the problem.
+
+Include:
+
+  * The problem with random posting
+  * Lack of search intent
+  * Poor internal linking
+  * AI Overviews impact
+  * Introduce SEO + AI content clusters as the solution
+
+Tone: educational, authoritative, eye-opening.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Prompt - 03
+
+03. GENERATE YOUR CONTENT CLUSTER
+
+You are designing UX content for an AI-powered content generator. Explain how users select a business type, city, and keyword to generate a complete SEO content cluster.
+
+Include:
+
+  * Business categories
+  * Generated outputs (pillar, supporting blogs, keywords, prompts, map)
+  * Emphasize automation and clarity
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Prompt - 04
+
+04. PROJECTED TRAFFIC GROWTH 
+
+You are an SEO analyst. Create a page explaining projected traffic growth comparing random blogging vs content clusters over 12 months.
+
+Include:
+
+  * Exponential growth explanation
+  * Authority compounding
+  * Graph interpretation
+  * Metrics shown in UI
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Prompt - 05
+
+05. HOW IT WORKS
+
+You are explaining a step-by-step SEO system. Clearly describe the 4-step workflow:
+
+  01. Choose business
+  02. Map cluster
+  03. Generate prompts
+  04. Publish & rank
+
+Tone: simple, systematic, reassuring.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
